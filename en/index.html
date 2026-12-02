@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Klára Davidová</title>
+<meta name="description" content="Social Media Manager and Content Marketing Specialist. Video, graphic design, Meta and Google Ads, strategy, LinkedIn executive branding and copywriting.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Allura&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--b:#6B1020;--b2:#540C19;--ink:#1B1214;--mut:#6E6466;--line:#E6DADC;--bg:#FFFFFF;--soft:#F8F2F2;--pink:#F1D9DC}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 32px}
+@media (max-width:640px){.w{padding:0 16px}}
+.D{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:-.005em}
+.lab{font:600 12px "Inter Tight";letter-spacing:.14em;text-transform:uppercase;color:var(--b)}
+.dots{font-size:26px;letter-spacing:4px;line-height:1}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:16px}
+.logo{font:600 13px "Inter Tight";letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+nav ul a{font:600 12.5px "Inter Tight";letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--mut)}
+nav ul a:hover{color:var(--b)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--b);color:#fff;font:600 14px "Inter Tight";padding:11px 20px;border-radius:999px;text-decoration:none;border:1.5px solid var(--b)}
+.btn.o{background:transparent;color:var(--b)}
+.btn.w2{background:#fff;color:var(--b);border-color:#fff}
+@media (max-width:820px){nav ul{display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:210px 1fr 210px;gap:20px;align-items:start;padding:40px 0 70px;position:relative}
+.hero .side{font-size:14.5px;color:var(--mut);margin-top:18px}
+.hero .side b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}
+.hero h1{font-size:clamp(76px,12vw,172px);color:var(--b);text-align:center;margin:0}
+.ph{width:min(330px,70vw);aspect-ratio:1;margin:-28px auto 0;border-radius:50%;overflow:hidden;position:relative;z-index:1;border:8px solid #fff;box-shadow:0 30px 60px -30px rgba(84,12,25,.65)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:center 80%;transform:scale(1.55);transform-origin:52% 90%}
+.script{font:400 clamp(70px,9vw,124px)/1 Allura,cursive;color:var(--b);text-align:center;transform:rotate(-6deg) translateX(14%);margin-top:-18px;white-space:nowrap}
+.pills{display:grid;gap:10px;margin-top:18px}
+.pill{border:1.5px solid var(--b);border-radius:16px;padding:10px 14px}
+.pill b{display:block;font:400 30px/1 Anton;color:var(--b)}
+.pill span{font-size:12px;color:var(--mut)}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;padding-bottom:40px}
+  .hero .side{order:3;text-align:center;margin:0}
+  .pills{order:4;grid-template-columns:repeat(3,1fr);margin:0}
+  .script{position:static;transform:rotate(-6deg);text-align:center;margin:-30px 0 0;order:2}
+}
+
+/* band */
+.band{background:var(--b);color:#fff;padding:80px 0}
+.band .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:30px 64px;align-items:end}
+.bside .stats{display:grid;grid-template-columns:1fr 1fr;gap:22px 30px;padding:24px 28px;margin:0}.bside .stats b{font-size:44px}.bside .stats span{font-size:13px}
+@media (max-width:900px){.band .w{grid-template-columns:1fr}}
+.band h2{font-size:clamp(60px,8vw,112px);margin:8px 0 22px}
+.band p{color:var(--pink);max-width:34em;margin:0 0 14px}
+.band .photo{border-radius:34px;overflow:hidden;aspect-ratio:1/1.05;border:6px solid #fff}
+.band .photo img{width:100%;height:100%;object-fit:cover}
+.stats{display:inline-grid;grid-template-columns:repeat(4,auto);gap:26px;background:#fff;color:var(--b);border-radius:16px;padding:14px 22px;margin-top:14px}
+.stats b{font:400 30px/1 Anton;display:block}
+.stats span{font-size:11.5px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{border:1.5px solid rgba(255,255,255,.5);border-radius:999px;padding:5px 13px;font-size:13.5px;font-weight:500}
+@media (max-width:900px){.band .w{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,auto)}}
+
+/* sections */
+section.s{padding:96px 0 0}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:30px;flex-wrap:wrap}
+.sh h2{font-size:clamp(56px,7.5vw,104px);color:var(--b);margin:0}
+.sh p{max-width:31em;color:var(--mut);margin:0 0 10px}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.svc{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.svc{grid-template-columns:1fr}}
+.sv{border:1.5px solid var(--b);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.sv .n{font:600 12px "Inter Tight";letter-spacing:.14em;color:var(--b)}
+.sv h3{font:400 30px/1 Anton;text-transform:uppercase;margin:0}
+.sv p{margin:0;color:var(--mut);font-size:14.5px}
+.sv .k{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.sv .k b{font:400 34px/1 Anton;color:var(--b);display:block}
+.sv .k span{font-size:12.5px;color:var(--mut)}
+.sv.f{background:var(--b);color:#fff}.sv.f .n,.sv.f .k b{color:#fff}.sv.f p,.sv.f .k span{color:var(--pink)}.sv.f .k{border-color:rgba(255,255,255,.25)}
+
+/* case study */
+.cs-top{display:flex;align-items:center;gap:14px;margin:0 0 6px}
+.cs-top .tag{background:var(--b);color:#fff;border-radius:999px;padding:4px 12px;font:600 12px "Inter Tight";letter-spacing:.1em;text-transform:uppercase}
+.blk{margin-top:30px}
+.blk .lab{margin-bottom:10px;display:flex;justify-content:space-between}
+.row{display:grid;grid-template-columns:290px minmax(0,1fr);gap:16px}
+@media (max-width:900px){.row{grid-template-columns:1fr}}
+.box{background:var(--b);color:#fff;border-radius:8px;padding:24px;font-size:15px}
+.box p{margin:0 0 12px;color:var(--pink)}
+.box b{color:#fff}
+.box .big{font:400 46px/1 Anton;color:#fff;margin-top:6px}
+.frame{border:1.5px solid var(--b);border-radius:16px;padding:10px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.post{position:relative;border-radius:10px;overflow:hidden;text-decoration:none}
+.post img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.badge{position:absolute;left:10px;bottom:10px;background:#fff;color:var(--b);border-radius:999px;padding:4px 11px;font:600 12.5px "Inter Tight";box-shadow:0 4px 14px -6px rgba(0,0,0,.4)}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.phone{border:7px solid var(--ink);border-radius:30px;overflow:hidden;aspect-ratio:9/16.5;position:relative;display:block;text-decoration:none}
+.phone img{width:100%;height:100%;object-fit:cover}
+.phone .badge{bottom:12px;left:12px}
+.play{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--b);display:grid;place-items:center;font-size:18px;padding-left:4px}
+.g5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.g5 img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+@media (max-width:600px){.g3{gap:6px}.phones{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}.phones a{flex:0 0 62%;scroll-snap-align:start}}
+.ana{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.ana{grid-template-columns:1fr 1fr}}
+.ana div{border:1.5px solid var(--b);border-radius:16px;padding:18px 20px}
+.ana s{color:#B49A9E;font:500 14px "Inter Tight";display:block;margin-bottom:4px}
+.ana b{display:block;font:400 clamp(36px,4vw,50px)/1 Anton;color:var(--b)}
+.ana span{font-size:12.5px;color:var(--mut)}
+.ana .f{background:var(--b)}.ana .f b{color:#fff}.ana .f s{color:#D59AA4}.ana .f span{color:var(--pink)}
+.ads{display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center;background:var(--ink);color:#fff;border-radius:22px;padding:28px 32px;margin-top:12px}
+.ads .l{display:flex;flex-direction:column;gap:6px}
+.ads .l .lab{color:#E7A7B2}
+.ads .big{font:400 clamp(48px,6vw,80px)/1 Anton}
+.ads .l span{color:#C9BDBF;font-size:14px}
+.ads ul{list-style:none;margin:0;padding:0;display:flex;gap:28px}
+.ads li{border-left:3px solid #E7A7B2;padding-left:14px}
+.ads li b{display:block;font:400 34px/1 Anton}
+.ads li span{font-size:12.5px;color:#C9BDBF}
+@media (max-width:820px){.ads{grid-template-columns:1fr}.ads ul{flex-wrap:wrap}}
+
+/* apertia grid */
+.ap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:1000px){.ap{grid-template-columns:1fr}}
+.ac{border:1.5px solid var(--b);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.ac h3{font:400 28px/1 Anton;text-transform:uppercase;margin:0}
+.ac p{margin:0;color:var(--mut);font-size:14.5px}
+.ac .m{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.ac .m b{display:block;font:400 32px/1 Anton;color:var(--b);white-space:nowrap}
+.ac .m span{font-size:12.5px;color:var(--mut);line-height:1.35;display:block;margin-top:4px}
+@media (max-width:600px){.ac .m{grid-template-columns:1fr 1fr}.ac .m b{font-size:28px;white-space:normal}}
+.ac.f{background:var(--b);color:#fff}.ac.f p,.ac.f .m span{color:var(--pink)}.ac.f .m b{color:#fff}.ac.f .m{border-color:rgba(255,255,255,.25)}
+.conf{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px;padding:18px 22px;background:var(--soft);border-radius:18px}
+.conf b{font:400 22px/1 Anton;text-transform:uppercase;color:var(--b);margin-right:8px}
+.conf span{border:1.5px solid var(--b);border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.links a{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:600;text-decoration:none}
+.links a:hover{border-color:var(--b);color:var(--b)}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--b)}
+.tl li{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,1.1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.tl .d{font:600 13px "Inter Tight";color:var(--b);letter-spacing:.06em}
+.tl h3{font:400 26px/1.02 Anton;text-transform:uppercase;margin:0 0 4px}
+.tl .co{font-size:14px;color:var(--mut)}
+.tl p{margin:0;font-size:14.5px;color:var(--mut)}
+@media (max-width:820px){.tl li{grid-template-columns:1fr;gap:6px}}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tools span{background:var(--soft);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:500}
+
+/* contact */
+.ct{background:var(--b);color:#fff;margin-top:100px;padding:80px 0}
+.ct .w{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.ct h2{font-size:clamp(64px,9vw,128px);margin:18px 0 18px;line-height:1.02}
+.ct .script2{font:400 clamp(54px,6vw,80px)/1 Allura,cursive;display:block;text-transform:none;margin-top:-8px}
+.ct p{color:var(--pink);max-width:30em}
+.cbox{background:#fff;color:var(--ink);border-radius:22px;padding:8px 22px}
+.cl{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.cl:last-child{border-bottom:0}
+.cl .l{display:block;font:600 11px "Inter Tight";letter-spacing:.12em;text-transform:uppercase;color:var(--b)}
+.cl .v{font:500 18px "Inter Tight";text-decoration:none;word-break:break-word}
+.copy{flex:none;background:var(--b);color:#fff;border:0;font:600 12px "Inter Tight";padding:8px 14px;border-radius:999px;cursor:pointer}
+@media (max-width:900px){.ct .w{grid-template-columns:1fr}}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:26px;font-size:13px;color:var(--mut)}
+:focus-visible{outline:2px solid var(--b);outline-offset:3px;border-radius:6px}
+
+/* testimonial */
+.rec{margin-top:16px;background:var(--soft);border-radius:28px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;position:relative}
+@media (max-width:900px){.rec{grid-template-columns:1fr;gap:22px}}
+.rec .q{font:400 120px/.6 Anton;color:var(--b);height:46px}
+.rec blockquote{margin:0;font:500 clamp(22px,2.4vw,30px)/1.3 "Inter Tight";letter-spacing:-.01em}
+.rec blockquote em{font-style:normal;background:linear-gradient(transparent 62%,#F1C6CD 0)}
+.rec .who{display:flex;align-items:center;gap:12px;margin-top:24px}
+.rec .av{width:48px;height:48px;border-radius:50%;background:var(--b);color:#fff;display:grid;place-items:center;font:400 20px Anton}
+.rec .who b{display:block}.rec .who span{font-size:13.5px;color:var(--mut)}
+.rec ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;align-content:center}
+.rec li{background:#fff;border-radius:16px;padding:14px 18px;font-size:14.5px;color:var(--mut)}
+.rec li b{display:block;font:400 26px/1.1 Anton;color:var(--b);margin-bottom:2px}
+
+.certs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+@media (max-width:900px){.certs{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.certs{grid-template-columns:1fr}}
+.cert{border:1.5px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.cert .t{font:600 11px "Inter Tight";letter-spacing:.12em;text-transform:uppercase;color:var(--b)}
+.cert b{font-weight:600;line-height:1.3}.cert span{font-size:13px;color:var(--mut)}
+.cert.e{background:var(--b);border-color:var(--b);color:#fff}.cert.e .t{color:#E7A7B2}.cert.e span{color:var(--pink)}
+
+button.cert{font:inherit;color:inherit;text-align:left;background:#fff;cursor:pointer;transition:border-color .15s,transform .15s}
+button.cert:hover{border-color:var(--b);transform:translateY(-2px)}
+.cert img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:10px;margin-bottom:10px;background:var(--soft)}
+.cert.e{justify-content:flex-end}
+dialog#cd{border:0;padding:0;border-radius:18px;max-width:min(920px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:#fff;overflow:hidden}
+dialog#cd::backdrop{background:rgba(27,18,20,.7)}
+#cd .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);font-weight:600}
+#cd .x{border:0;background:var(--b);color:#fff;width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer;flex:none}
+#cd img{max-height:calc(100dvh - 90px);width:auto;max-width:100%;margin:0 auto}
+
+/* proof gallery */
+.proofs{margin-top:16px}
+.proofs .lab{display:flex;justify-content:space-between;margin-bottom:10px}
+.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:auto;gap:12px}
+.pg .w2{grid-column:span 2}
+@media (max-width:900px){.pg{grid-template-columns:1fr 1fr}.pg .w2{grid-column:span 2}}
+.pf{min-width:0;background:var(--soft);border:1.5px solid var(--line);border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:10px;cursor:pointer;font:inherit;color:inherit;text-align:left;transition:border-color .15s,transform .15s}
+.pf:hover{border-color:var(--b);transform:translateY(-2px)}
+.pf .im{background:#fff;border-radius:10px;overflow:hidden;height:300px;display:flex;align-items:center;justify-content:center}
+.pf .im img{height:100%;width:100%;object-fit:contain}
+.pf.tall .im{background:#111}
+.pf.wide .im{height:150px}
+.pf .cap{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:0 4px}
+.pf .cap b{font:400 24px/1 Anton;color:var(--b);white-space:nowrap}
+.pf .cap span{font-size:12.5px;color:var(--mut);text-align:right}
+@media (max-width:600px){.pf .im{height:220px}.pf.wide .im{height:110px}}
+
+.fan{position:relative;height:clamp(250px,30vw,360px);margin:18px auto 0;max-width:520px;z-index:1}
+.fan img{position:absolute;top:0;width:38%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;border:5px solid #fff;box-shadow:0 26px 50px -26px rgba(84,12,25,.7)}
+.fan img:nth-child(1){left:4%;top:34px;transform:rotate(-9deg)}
+.fan img:nth-child(2){left:31%;width:38%;aspect-ratio:9/14;border-color:var(--ink);border-width:6px;z-index:2}
+.fan img:nth-child(3){right:4%;top:34px;transform:rotate(9deg)}
+.coll2{display:grid;grid-template-columns:1fr 1fr;gap:12px;transform:rotate(2deg)}
+.coll2 img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;border:5px solid #fff}
+.coll2 img:nth-child(2),.coll2 img:nth-child(3){object-position:center 40%}
+.coll2 img:nth-child(odd){transform:translateY(18px)}
+
+.gst{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+@media (max-width:820px){.gst{grid-template-columns:repeat(3,1fr)}}
+.gst div{border:1.5px solid var(--b);border-radius:14px;padding:12px 16px}
+.gst div:first-child{background:var(--b);color:#fff}.gst div:first-child b{color:#fff}.gst div:first-child span{color:var(--pink)}
+.gst b{display:block;font:400 30px/1 Anton;color:var(--b)}.gst span{font-size:12px;color:var(--mut)}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (max-width:600px){.g4{grid-template-columns:1fr 1fr}}
+.adi{border:0;padding:0;background:#fff;border-radius:10px;overflow:hidden;cursor:pointer;transition:transform .15s}
+.adi:hover{transform:translateY(-3px)}
+.adi img{width:100%;aspect-ratio:4/5;object-fit:cover}
+
+.rep{margin-top:16px}
+.rep .lab{display:flex;justify-content:space-between;gap:10px;margin-bottom:10px}
+.rg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.rg{grid-template-columns:1fr 1fr}}
+.ri{border:1.5px solid var(--b);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.ri .l{font:600 11px "Inter Tight";letter-spacing:.1em;text-transform:uppercase;color:var(--b)}
+.ri b{font:400 clamp(28px,2.8vw,38px)/1.05 Anton;color:var(--b);margin-top:8px}
+.ri .d{font-size:13px;color:var(--ink)}
+.ri .m{font-size:12px;color:var(--mut);margin-top:auto;padding-top:8px}
+.ri.f{background:var(--b)}.ri.f .l{color:#E7A7B2}.ri.f b,.ri.f .d{color:#fff}.ri.f .m{color:var(--pink)}
+
+.ana .thr{grid-column:span 3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:18px;align-items:center;padding:18px 20px}
+.ana .thr .tt{display:flex;flex-direction:column;gap:2px;border:0;padding:0;border-radius:0;background:none}
+.ana .thr .tlab{font:600 11px "Inter Tight";letter-spacing:.1em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.ana .thr .tn{margin-top:10px;font-size:13.5px}
+.ana .thr img{width:100%;max-height:190px;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line)}
+@media (max-width:900px){.ana .thr{grid-column:span 2;grid-template-columns:1fr}}
+
+.score{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);background:var(--b);color:#fff;border-radius:28px;overflow:hidden}
+@media (max-width:900px){.score{grid-template-columns:1fr}}
+.sc-l{padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;justify-content:center;gap:10px}
+.sc-l .k{font:600 12px "Inter Tight";letter-spacing:.12em;text-transform:uppercase;color:#E7A7B2}
+.sc-big{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px}
+.sc-big s{font:400 clamp(30px,3.4vw,46px)/1 Anton;color:#D08A97;text-decoration-thickness:2px}
+.sc-big span{font-size:32px;color:#E7A7B2}
+.sc-big b{font:400 clamp(88px,11vw,150px)/.9 Anton;letter-spacing:-.01em}
+.sc-l p{margin:0;color:var(--pink);max-width:28em}
+.sc-r{list-style:none;margin:0;padding:clamp(14px,2.4vw,26px) clamp(22px,3vw,36px);background:#fff;color:var(--ink);display:flex;flex-direction:column;justify-content:center;border:1.5px solid var(--b);border-radius:0 28px 28px 0}
+@media (max-width:900px){.sc-r{border-radius:0 0 28px 28px}}
+.sc-r li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:15px 0;border-bottom:1px solid var(--line)}
+.sc-r li:last-child{border-bottom:0}
+.sc-r span{font-size:14px;color:var(--mut)}
+.sc-r b{font:400 clamp(28px,2.8vw,36px)/1 Anton;color:var(--b);white-space:nowrap}
+.sc-r b s{font:500 15px "Inter Tight";color:#B49A9E;margin-right:10px;vertical-align:middle}
+.g3.g4k{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:600px){.g3.g4k{grid-template-columns:1fr 1fr}.g3.g4k a{display:block!important}}
+
+.liex{display:grid;grid-template-columns:1fr;gap:28px;background:var(--b);color:#fff;border-radius:22px;padding:clamp(22px,3.4vw,36px);margin-bottom:14px;align-items:start}
+@media (max-width:900px){.liex{grid-template-columns:1fr}}
+.liex h3{font:400 30px/1 Anton;text-transform:uppercase;margin:8px 0 10px}
+.liex p{margin:0;color:var(--pink);max-width:40em}
+.li-m{list-style:none;margin:22px 0 0;padding:20px 0 0;border-top:1px solid rgba(255,255,255,.25);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 20px}
+@media (max-width:1000px){.li-m{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:600px){.li-m{grid-template-columns:1fr 1fr}}
+.li-m b{display:block;font:400 34px/1 Anton}
+.li-m span{font-size:12.5px;color:var(--pink);line-height:1.35;display:block;margin-top:4px}
+.li-img{position:relative;border:0;padding:0;background:#fff;border-radius:14px;overflow:hidden;cursor:pointer}
+.li-img img{width:100%;max-height:420px;object-fit:cover;object-position:top}
+.rg.rg2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rec2{margin:16px 0 0;background:var(--soft);border-radius:28px;padding:clamp(24px,4vw,48px)}
+.rec2 .q{font:400 110px/.6 Anton;color:var(--b);height:42px}
+.rec2 blockquote{margin:0;columns:2 320px;column-gap:44px}
+.rec2 blockquote p{margin:0 0 14px;font-size:15.5px;line-height:1.65;break-inside:avoid}
+.rec2 blockquote p:first-child{font:500 clamp(19px,1.9vw,23px)/1.4 "Inter Tight";column-span:all;margin-bottom:20px;max-width:46em}
+.rec2 figcaption{display:flex;align-items:center;gap:12px;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+.rec2 .av{width:46px;height:46px;border-radius:50%;background:var(--b);color:#fff;display:grid;place-items:center;font:400 20px Anton;flex:none}
+.rec2 figcaption b{display:block}.rec2 figcaption span{font-size:13.5px;color:var(--mut)}
+.ap .ac .m{grid-template-columns:1fr;gap:12px}.ap .ac .m>div{display:flex;align-items:baseline;gap:12px}.ap .ac .m b{font-size:30px;min-width:0}.ap .ac .m span{margin:0}
+.li-img .badge{display:none}
+
+.pj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.pj{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.pj{grid-template-columns:1fr}}
+.pj-c{border:1.5px solid var(--b);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.pj-c:nth-child(-n+2){background:var(--b);color:#fff}
+.pj-c:nth-child(-n+2) .pj-m{color:#E7A7B2}.pj-c:nth-child(-n+2) p,.pj-c:nth-child(-n+2) .pj-l{color:var(--pink)}
+.pj-m{font:600 11.5px "Inter Tight";letter-spacing:.1em;text-transform:uppercase;color:var(--b)}
+.pj-c h3{font:400 28px/1 Anton;text-transform:uppercase;margin:0}
+.pj-c p{margin:0;font-size:14.5px;color:var(--mut)}
+.pj-l{margin-top:auto;padding-top:10px;font-size:13.5px;font-weight:600;color:var(--b);text-decoration:none}
+a.pj-l:hover{text-decoration:underline}
+.pj-c ul{margin:4px 0 0;padding-left:18px;font-size:14px;color:var(--mut);display:grid;gap:4px}
+.pj-c:nth-child(-n+2) ul{color:var(--pink)}
+.pj-k{display:inline-block;align-self:flex-start;margin-top:8px;background:var(--soft);color:var(--b);border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:600}
+.pj-c:nth-child(-n+2) .pj-k{background:#fff}
+
+/* click hints */
+.phone,.post,.adi{position:relative;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
+.phone:hover,.post:hover,.adi:hover{transform:translateY(-4px);box-shadow:0 18px 34px -18px rgba(84,12,25,.55)}
+.hint{position:absolute;top:10px;right:10px;z-index:3;background:var(--b);color:#fff;font:600 12px "Inter Tight";padding:5px 10px;border-radius:999px;box-shadow:0 4px 12px -4px rgba(0,0,0,.4);transition:transform .2s ease}
+.phone:hover .hint,.post:hover .hint,.adi:hover .hint{transform:scale(1.08)}
+.tap-demo>.phone:first-child::after{content:"";position:absolute;z-index:4;left:58%;top:58%;width:34px;height:34px;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 2l14 9-6.5 1.5L16 20l-2.6 1.3-3.5-7.6L5 18z' fill='%23fff' stroke='%231B1214' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain;
+ animation:tapmove 3.2s ease-in-out infinite;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+.tap-demo>.phone:first-child::before{content:"";position:absolute;z-index:3;left:calc(58% - 6px);top:calc(58% - 6px);width:22px;height:22px;border-radius:50%;border:2px solid #fff;opacity:0;animation:tapring 3.2s ease-out infinite;pointer-events:none}
+@keyframes tapmove{0%{transform:translate(40px,50px);opacity:0}15%{opacity:1}45%{transform:translate(0,0)}52%{transform:translate(0,0) scale(.85)}60%{transform:translate(0,0) scale(1)}85%{opacity:1}100%{transform:translate(0,0);opacity:0}}
+@keyframes tapring{0%,50%{opacity:0;transform:scale(.4)}55%{opacity:1}80%{opacity:0;transform:scale(2.2)}100%{opacity:0}}
+.tap-demo:hover>.phone:first-child::after,.tap-demo:hover>.phone:first-child::before{display:none}
+@media (prefers-reduced-motion:reduce){.tap-demo>.phone:first-child::after,.tap-demo>.phone:first-child::before{display:none}.phone:hover,.post:hover,.adi:hover{transform:none}}
+.lang{font:600 12.5px "Inter Tight";letter-spacing:.1em;color:var(--b);text-decoration:none;border:1.5px solid var(--b);border-radius:999px;padding:8px 12px;margin-left:auto;margin-right:10px}
+.lang:hover{background:var(--b);color:#fff}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main"><div class="w">
+  <a class="logo" href="#top">Klára Davidová</a>
+  <ul><li><a href="#co-delam">What I do</a></li><li><a href="#kontexta">Kontexta</a></li><li><a href="#apertia">Apertia</a></li><li><a href="#praxe">Projects</a></li></ul>
+  <a class="lang" href="../" hreflang="cs" aria-label="Česká verze">CZ</a>
+  <a class="btn" href="#kontakt">Get in touch ↗</a>
+</div></nav>
+
+<header class="w" id="top">
+  <div class="hero">
+    <div class="side"><b>Social Media Manager &amp; Content Specialist</b>I film, edit and design graphics and ads. I measure the results of everything and build the strategy around them.</div>
+    <div><h1 class="D">Social media</h1><div class="script" aria-hidden="true">&amp; content</div></div>
+    <div class="pills">
+      <div class="pill"><b>1.47M</b><span>monthly views on Instagram</span></div>
+      <div class="pill"><b>11.73</b><span>ROAS on Meta Ads</span></div>
+      <div class="pill"><b>591K</b><span>CEO LinkedIn impressions</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="o-mne"><div class="w">
+  <div>
+    <div class="dots" aria-hidden="true">•••</div>
+    <h2 class="D">About me</h2>
+    <p>I’m Klára from Ostrava, Czech Republic, and I do social media marketing from the first idea to the final result. I film and edit content myself, design graphics and ad creatives, and write the copy.</p>
+    <p>I work as a freelancer for e-commerce stores, local businesses, agencies and tech companies, including Toys for Kids and Kaldi Cafe Futurum. Most recently I grew the Instagram of the AI startup Kontexta; before that I led marketing and PR for the Apertia.ai group.</p>
+    </div>
+  <div class="bside"><div class="stats"><div><b>4+</b><span>years of experience</span></div><div><b>13</b><span>channels at once</span></div><div><b>3</b><span>AI conferences</span></div><div><b>3</b><span>certificates</span></div></div>
+    <div class="chips"><span>Video & editing</span><span>Graphic design</span><span>Meta & Google Ads</span><span>Strategy & analytics</span><span>LinkedIn branding</span><span>Copywriting</span><span>Newsletters</span></div>
+  </div>
+</div></section>
+
+<section class="s" id="co-delam"><div class="w">
+  <div class="sh"><h2 class="D">What I do</h2><p>In marketing and content creation since 2022. I focus on hard data – revenue, ROAS and CPA – not likes.</p></div>
+  <div class="svc">
+    <div class="sv f"><span class="n">01</span><h3>Video & editing</h3><p>Reels, TikToks and Shorts. Script, filming, editing and captions. In UGC videos I’m the one on camera.</p></div>
+    <div class="sv"><span class="n">02</span><h3>Graphic design</h3><p>Posts, carousels, stories and ad visuals in Canva and Figma. Concept, copy and design.</p></div>
+    <div class="sv"><span class="n">03</span><h3>Meta & Google Ads</h3><p>Ad creatives and performance campaigns. I test, evaluate and scale.</p></div>
+    <div class="sv"><span class="n">04</span><h3>Strategy & analytics</h3><p>Competitor and audience research, content strategy and monthly reports that drive decisions.</p></div>
+    <div class="sv"><span class="n">05</span><h3>LinkedIn branding</h3><p>Personal brands for company leaders: content, ghostwriting and follower growth.</p></div>
+    <div class="sv"><span class="n">06</span><h3>Copywriting & newsletters</h3><p>Social media copy, sales and educational emails and a LinkedIn newsletter.</p></div>
+    <div class="sv"><span class="n">07</span><h3>AI in content</h3><p>I use ChatGPT, Claude, Midjourney and ElevenLabs every day for scripts, visuals, storyboards, avatars and synthetic voice.</p></div>
+  </div>
+</div></section>
+
+<section class="s" id="kontexta"><div class="w">
+  <div class="cs-top"><span class="tag">Case study 01</span><span class="lab">Kontexta AI · May–October 2026</span></div>
+  <div class="sh"><h2 class="D">Kontexta</h2><p>Instagram and Threads for an AI startup for students. I created all the content myself – from the idea through filming and editing to graphics.</p></div>
+
+  <div class="blk"><div class="lab"><span>Results in 6 months</span><span>01</span></div>
+    <div class="score">
+      <div class="sc-l"><span class="k">May → October 2026</span><div class="sc-big"><s>242K</s><span aria-hidden="true">→</span><b>1.47M</b></div><p>monthly Instagram views. Videos made up 79% of them.</p></div>
+      <ul class="sc-r">
+        <li><span>Organic views per month</span><b><s>50K</s>295K</b></li>
+        <li><span>Followers</span><b><s>1,099</s>2,911</b></li>
+        <li><span>Profile visits per month</span><b><s>706</s>5,896</b></li>
+        <li><span>Website clicks per month</span><b><s>49</s>900+</b></li>
+        <li><span>Threads from zero · views 1 Jun – 5 Nov 2026</span><b><s>0</s>198K+</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="blk"><div class="lab"><span>Video content</span><span>02</span></div>
+    <div class="row">
+      <div class="box"><p>Short-form video drove organic growth. <b>I come up with the hook, write the script, film and edit</b> with captions and sound.</p><p>In the UGC videos, I’m the one on camera.</p><div class="big">81,804</div><p style="margin:0">views on my best video</p></div>
+      <div class="phones tap-demo">
+        <a class="phone" href="https://www.instagram.com/reel/Ddq_NiGMyOq/" target="_blank" rel="noopener" aria-label="UGC video on Instagram"><span class="hint" aria-hidden="true">Play ↗</span><img src="../img/ig/Ddq_NiGMyOq.jpg" alt="UGC video: Did they ban AI?"><span class="play" aria-hidden="true">▶</span><span class="badge">UGC · 81,804 views</span></a>
+        <a class="phone" href="https://www.instagram.com/reel/DcEN676s_nb/" target="_blank" rel="noopener" aria-label="Video Our first review on Instagram"><span class="hint" aria-hidden="true">Play ↗</span><img src="../img/ig/DcEN676s_nb.jpg" alt="Video: Our first review"><span class="play" aria-hidden="true">▶</span><span class="badge">20,622 views</span></a>
+        <a class="phone" href="https://www.instagram.com/reel/DcTHtfZsdvi/" target="_blank" rel="noopener" aria-label="Video How not to risk your thesis on Instagram"><span class="hint" aria-hidden="true">Play ↗</span><img src="../img/ig/DcTHtfZsdvi.jpg" alt="Video: How not to risk your thesis"><span class="play" aria-hidden="true">▶</span><span class="badge">19,198 views</span></a>
+        <a class="phone" href="https://www.instagram.com/reel/Db81w4qRGHZ/" target="_blank" rel="noopener" aria-label="Video 3 websites on Instagram"><span class="hint" aria-hidden="true">Play ↗</span><img src="../img/ig/Db81w4qRGHZ.jpg" alt="Video: 3 websites your school didn’t tell you about"><span class="play" aria-hidden="true">▶</span><span class="badge">22,285 views</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="blk"><div class="lab"><span>Graphic design</span><span>03</span></div>
+    <div class="gst"><div><b>4,921</b><span>organic views across 4 posts</span></div><div><b>2,406</b><span>accounts reached</span></div><div><b>59</b><span>interactions</span></div></div>
+    <div class="row">
+      <div class="box"><p>Educational posts, comparisons and meme formats that explain the product <b>without long reads</b>.</p><p>I design the concept, copy and graphics myself in Canva.</p></div>
+      <div class="frame">
+        <div class="g3 g4k">
+          <a class="post" href="https://www.instagram.com/p/Dc3fSdYEeJt/" target="_blank" rel="noopener"><span class="hint" aria-hidden="true">Open ↗</span><img src="../img/ig/Dc3fSdYEeJt.jpg" alt="Graphic: real source vs. made-up source"><span class="badge">1,695 views</span></a>
+          <a class="post" href="https://www.instagram.com/p/DeQ5RBMEYMx/" target="_blank" rel="noopener"><span class="hint" aria-hidden="true">Open ↗</span><img src="../img/ig/DeQ5RBMEYMx.jpg" alt="Graphic: paying a fortune for AI every month"><span class="badge">2,070 views</span></a>
+          <a class="post" href="https://www.instagram.com/p/De4dPwTuvv_/" target="_blank" rel="noopener"><span class="hint" aria-hidden="true">Open ↗</span><img src="../img/ig/De4dPwTuvv_.jpg" alt="Graphic: everything Kontexta can do"><span class="badge">779 views</span></a>
+          <a class="post" href="https://www.instagram.com/p/DakyRfUEUe8/" target="_blank" rel="noopener"><span class="hint" aria-hidden="true">Open ↗</span><img src="../img/ig/DakyRfUEUe8.jpg" alt="Post: Kontexta quick review"><span class="badge">377 views</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="blk"><div class="lab"><span>Ad creatives · Meta Ads</span><span>04</span></div>
+    <div class="row">
+      <div class="box"><p>Ad visuals for Facebook and Instagram. Memes, comparisons and “screenshot” formats that <b>don’t feel like ads</b>.</p><p>Idea, copy and design by me.</p></div>
+      <div class="frame"><div class="g4">
+        <button type="button" class="adi" data-cert="../img/ads/ad-bankovni-ucet.jpg" data-t="Ad: My bank account"><span class="hint" aria-hidden="true">Enlarge ⤢</span><img src="../img/ads/ad-bankovni-ucet.jpg" alt="Ad visual: My bank account"></button>
+        <button type="button" class="adi" data-cert="../img/ads/ad-konverzace.jpg" data-t="Ad: Average conversation with AI"><span class="hint" aria-hidden="true">Enlarge ⤢</span><img src="../img/ads/ad-konverzace.jpg" alt="Ad visual: Average conversation with AI"></button>
+        <button type="button" class="adi" data-cert="../img/ads/ad-mas-problem.jpg" data-t="Ad: Got a problem?"><span class="hint" aria-hidden="true">Enlarge ⤢</span><img src="../img/ads/ad-mas-problem.jpg" alt="Ad visual: Got a problem?"></button>
+        <button type="button" class="adi" data-cert="../img/ads/ad-chatgpt.jpg" data-t="Ad: ChatGPT 5.1"><span class="hint" aria-hidden="true">Enlarge ⤢</span><img src="../img/ads/ad-chatgpt.jpg" alt="Ad visual: ChatGPT"></button>
+      </div></div>
+    </div>
+        <div class="ads">
+      <div class="l"><span class="lab">Meta Ads · Back to School</span><div class="big">CZK 101,000+</div><span>in revenue from two of my ad visuals in 14 days</span></div>
+      <ul><li><b>11.73</b><span>ROAS</span></li><li><b>CZK 144</b><span>cost per conversion</span></li></ul>
+    </div>
+    <div class="links"><a href="https://www.instagram.com/kontexta.cz/" target="_blank" rel="noopener">Instagram @kontexta.cz ↗</a><a href="https://kontexta.cz" target="_blank" rel="noopener">kontexta.cz ↗</a></div>
+  </div>
+</div></section>
+
+<section class="s" id="apertia"><div class="w">
+  <div class="cs-top"><span class="tag">Case study 02</span><span class="lab">Apertia.ai & PrávníBot · 2025–2026</span></div>
+  <div class="sh"><h2 class="D">Apertia</h2><p>Marketing and PR for a Czech AI group across 13 channels: leadership LinkedIn, campaigns, SEO for three websites, social media and AI conferences.</p></div>
+  <div class="blk"><div class="lab"><span>Graphic design</span><span>01</span></div>
+    <div class="frame"><div class="g3">
+      <a class="post" href="https://www.instagram.com/p/DW0xz5oCiyp/" target="_blank" rel="noopener"><span class="hint" aria-hidden="true">Open ↗</span><img src="../img/ads/ap-automatizace.jpg" alt="AutoERP carousel: How marketing automation works"><span class="badge">AutoERP carousel</span></a>
+      <a class="post" href="https://www.instagram.com/p/DNp5nfmt_bI/" target="_blank" rel="noopener"><span class="hint" aria-hidden="true">Open ↗</span><img src="../img/ads/ap-8ai.jpg" alt="Graphic: 8 AI modules"><span class="badge">Apertia graphic</span></a>
+      <a class="post" href="https://www.instagram.com/p/DGnN2BYBXeA/" target="_blank" rel="noopener"><span class="hint" aria-hidden="true">Open ↗</span><img src="../img/ads/ap-fefo.jpg" alt="Case study: FEFO warehouse system"><span class="badge">Case study</span></a>
+    </div></div>
+  </div>
+  <div class="blk"><div class="lab"><span>Results</span><span>02</span></div>
+  <div class="liex">
+    <div class="li-t"><span class="lab" style="color:#E7A7B2">LinkedIn executive branding</span><h3>Leadership personal brands</h3>
+      <p>I wrote and managed LinkedIn for CEO Eva Strejcová and founder David Strejc (in Czech and English), the Apertia company page and the “AI agents in ERP” newsletter.</p>
+      <ul class="li-m">
+        <li><b>591K</b><span>CEO profile impressions per year, +143.9% YoY</span></li>
+        <li><b>86K+</b><span>LinkedIn members reached</span></li>
+        <li><b>25,423</b><span>CEO followers</span></li>
+        <li><b>470K</b><span>founder impressions per year, +43%</span></li>
+        <li><b>26K</b><span>company page impressions per month</span></li>
+        <li><b>3,861</b><span>newsletter subscribers</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ap">
+    <div class="ac"><span class="lab">Performance campaigns</span><h3>Meta & Google Ads</h3><p>Creatives, setup and optimisation of campaigns for AutoCRM and AutoERP.</p>
+      <div class="m"><div><b>CZK 680 → 149</b><span>per conversion for AutoCRM</span></div><div><b>+450%</b><span>conversions for AutoCRM</span></div><div><b>171</b><span>conversions per month for AutoERP</span></div></div></div>
+    <div class="ac"><span class="lab">SEO & website content</span><h3>Three websites on Google</h3><p>SEO content for autoerp.cz, autocrm.cz and wpdistro.cz over 16 months. #1 on Google for “auto erp” and “erp vms”.</p>
+      <div class="m"><div><b>3.46M</b><span>search impressions</span></div><div><b>15.2K</b><span>clicks to the websites</span></div><div><b>#29 → #2</b><span>rank for “erp systém” (ERP system)</span></div></div></div>
+    <div class="ac"><span class="lab">Social media · whole period</span><h3>Instagram, Threads, TikTok</h3><p>Reels, carousels and text posts for Apertia and PrávníBot. I launched PrávníBot’s Threads from zero.</p>
+      <div class="m"><div><b>957K</b><span>total Apertia Instagram views, incl. ads</span></div><div><b>527K</b><span>Threads views for Apertia and PrávníBot</span></div><div><b>264.6K</b><span>TikTok views per year</span></div></div></div>
+  </div>
+  </div>
+  <div class="rep"><div class="lab"><span>More numbers from my monthly reports</span><span>03</span></div><div class="rg rg2"><div class="ri"><span class="l">E-mail newsletter</span><b>up to 44%</b><span class="d">open rate, database of 4,600 contacts</span></div><div class="ri"><span class="l">Meta Ads · Apertia</span><b>4,085</b><span class="d">clicks per month at CZK 4.49 CPC (October 2025)</span></div></div></div>
+  <figure class="rec2" aria-label="Recommendation">
+    <div class="q" aria-hidden="true">“</div>
+    <blockquote>
+      <p>As the company’s CEO, I can confirm that Klára was a key and the most capable member of our team. She ran all of our marketing essentially single-handedly. Over a year and a half she showed tremendous conscientiousness, independence and one hundred percent commitment.</p>
+      <p>Klára is someone you can fully rely on. She always went out of her way for us and naturally helped wherever it was needed, far beyond her regular job description.</p>
+      <p>Our company follows a strict AI-first approach, and Klára worked with these tools every day. She fully coordinated activities across 13 marketing channels. She played a key role in growing our social media, especially LinkedIn, and integrated AI into everyday routines – from generating and editing marketing videos to GEO (Generative Engine Optimization) for engines such as ChatGPT and Perplexity.</p>
+      <p>The hard data from her work speaks for itself:</p>
+      <p>Organic social reach: 637k+ impressions on LinkedIn, 544k+ on Instagram, 264k+ on TikTok and 133k+ on Threads (in 90 days).</p>
+      <p>Website performance: managing WP Distro (1.28M impressions) and AutoCRM (1.22M impressions).</p>
+      <p>Complete marketing and copywriting management of the PravniBot.cz project.</p>
+      <p>Klára is exceptionally well organised, approaches tasks responsibly and resolves any project issues or data anomalies immediately and proactively.</p>
+      <p>Paradoxically, the only reason our collaboration is ending is the success of the automation and AI systems Klára helped implement, which eventually fully covered her role. She is leaving simply because the processes worked a little too well.</p>
+      <p>I highly recommend Klára for her work ethic, people skills and technical abilities. She will be a great partner for any dynamic or international team.</p>
+    </blockquote>
+    <figcaption><span class="av" aria-hidden="true">E</span><div><b>Eva Strejcová</b><span>CEO, Apertia.ai &amp; AutoERP, Klára’s direct manager · LinkedIn recommendation, 8 June 2026 (translated from Czech)</span></div></figcaption>
+  </figure>
+  <div class="conf"><b>3 AI conferences</b><span>AI Conference Prague</span><span>AI Conference Brno</span><span>AI Conference for the public</span></div>
+  <div class="links"><a href="https://apertia.ai" target="_blank" rel="noopener">apertia.ai ↗</a><a href="https://pravnibot.cz" target="_blank" rel="noopener">pravnibot.cz ↗</a><a href="https://autoerp.cz" target="_blank" rel="noopener">autoerp.cz ↗</a><a href="https://autocrm.cz" target="_blank" rel="noopener">autocrm.cz ↗</a><a href="https://www.instagram.com/apertia.ai/" target="_blank" rel="noopener">Instagram @apertia.ai ↗</a></div>
+</div></section>
+
+<section class="s" id="praxe"><div class="w">
+  <div class="sh"><h2 class="D">Projects</h2><p>Companies and projects I’ve worked on. <a class="btn o" href="../cv-klara-davidova-en.pdf" target="_blank" rel="noopener" style="margin-top:12px">Download CV ↗</a></p></div>
+  <div class="pj">
+    <article class="pj-c"><span class="pj-m">AI startup for thesis writing · 5–10/2026</span><h3>Kontexta AI</h3><ul><li>All Instagram content: ideas, scripts, filming, editing and graphics</li><li>UGC videos with me on camera</li><li>Threads from zero to 198K+ views</li><li>Ad visuals for Meta Ads (Back to School: CZK 101,000+, ROAS 11.73)</li><li>Monthly reports and content strategy</li></ul><span class="pj-k">Instagram from 242K to 1.47M monthly views</span><a class="pj-l" href="https://kontexta.cz" target="_blank" rel="noopener">kontexta.cz ↗</a></article>
+    <article class="pj-c"><span class="pj-m">ERP & CRM with AI agents · 1/2025–6/2026</span><h3>Apertia.ai</h3><ul><li>Marketing and PR across 13 channels, essentially as a one-person team</li><li>CEO and founder LinkedIn (591K and 470K impressions per year)</li><li>Company LinkedIn and the “AI agents in ERP” newsletter (3,861 subscribers)</li><li>Instagram, TikTok and Threads; ads with AI avatars and voiceovers</li><li>Promotion, registrations and logistics for 3 AI conferences</li></ul><span class="pj-k">CEO recommendation on LinkedIn</span><a class="pj-l" href="https://apertia.ai" target="_blank" rel="noopener">apertia.ai ↗</a></article>
+    <article class="pj-c"><span class="pj-m">AI contract review · 2–6/2026</span><h3>PrávníBot.cz</h3><ul><li>Threads from zero: 219K+ impressions and 1,251 interactions</li><li>Company LinkedIn: impressions +602%, engagement +480%</li><li>Instagram (94% from Reels) and TikTok launch</li><li>Sales and educational B2B newsletters</li></ul><span class="pj-k">Full marketing and copywriting</span><a class="pj-l" href="https://pravnibot.cz" target="_blank" rel="noopener">pravnibot.cz ↗</a></article>
+    <article class="pj-c"><span class="pj-m">Business software · 2025–2026</span><h3>AutoERP & AutoCRM</h3><ul><li>Meta and Google Ads campaigns: creatives, setup, optimisation</li><li>AutoCRM cost per conversion from CZK 680 to 149–190 (+450% conversions)</li><li>AutoERP up to 171 conversions per month</li><li>SEO content for 3 websites: 3.46M impressions, #1 for “auto erp”</li></ul><span class="pj-k">“erp systém” from #29 to #2</span><a class="pj-l" href="https://autoerp.cz" target="_blank" rel="noopener">autoerp.cz · autocrm.cz ↗</a></article>
+    <article class="pj-c"><span class="pj-m">AI marketing agent · 2026</span><h3>Draivix Pump</h3><ul><li>I helped build it in Codex</li><li>The agent plans campaigns and writes content and ads</li><li>It does SEO, GEO and competitor analysis</li><li>It’s based on the marketing workflows I used</li></ul><a class="pj-l" href="https://pump.draivix.com/" target="_blank" rel="noopener">pump.draivix.com ↗</a></article>
+    <article class="pj-c"><span class="pj-m">Freelance · since 5/2026</span><h3>E-commerce & agencies</h3><ul><li>Facebook and Instagram management for online stores and community management</li><li>Posts, carousels, Reels and Stories</li><li>Product photography and video</li><li>Newsletters for agencies with 35–44% open rates</li><li>Graphics for Meta performance ads</li></ul><span class="pj-l">freelance</span></article>
+    <article class="pj-c"><span class="pj-m">CRM platform · 7/2023–8/2024</span><h3>ATOLLON</h3><ul><li>Market research and finding contacts at target companies</li><li>CRM database management and cleanup</li><li>Briefs and instructions for an external call centre</li><li>Market segmentation for lead generation</li></ul><span class="pj-l">marketing & sales</span></article>
+    <article class="pj-c"><span class="pj-m">Online store & café · 10/2022–8/2023</span><h3>Toys for Kids & Kaldi Cafe</h3><ul><li>Facebook and Instagram strategy and management</li><li>Product photography, Reels and Stories</li><li>Sales-focused Meta campaigns</li><li>Community management</li></ul><span class="pj-k">My first projects</span><span class="pj-l">social media</span></article>
+  </div>
+  <div class="tools"><span>CapCut</span><span>Canva</span><span>Figma</span><span>Opus Clip</span><span>Meta Business Suite</span><span>Google Ads</span><span>Search Console</span><span>LinkedIn</span><span>ChatGPT</span><span>Claude</span><span>Midjourney</span><span>ElevenLabs</span><span>Atollon CRM</span><span>Czech · English</span></div>
+  <div class="certs">
+    <div class="cert e"><span class="t">Education</span><b>Marketing Communications</b><span>Tomas Bata University in Zlín</span></div>
+    <button class="cert c" type="button" data-cert="../img/cert/orange-academy.jpg" data-t="Orange Academy · Internet, Multimedia and New Media Buyer"><img src="../img/cert/orange-academy.jpg" alt="Orange Academy certificate"><span class="t">Accredited by the Czech Ministry of Education · 2025</span><b>Internet, Multimedia and New Media Buyer</b><span>Orange Academy · 180 hours</span></button>
+    <button class="cert c" type="button" data-cert="../img/cert/ai-institute.jpg" data-t="AI Institute · Artificial Intelligence for Everyone"><img src="../img/cert/ai-institute.jpg" alt="AI Institute certificate"><span class="t">Certificate · 2024</span><b>Artificial Intelligence for Everyone</b><span>AI Institute · 6 weeks</span></button>
+    <button class="cert c" type="button" data-cert="../img/cert/marketing-pro.jpg" data-t="Marketing PRO 3.0"><img src="../img/cert/marketing-pro.jpg" alt="Marketing PRO 3.0 certificate"><span class="t">Certificate · 2022</span><b>Marketing PRO 3.0: social media and targeted advertising</b><span>Marketing PRO · 3 months</span></button>
+  </div>
+</div></section>
+
+<section class="ct" id="kontakt"><div class="w">
+  <div><div class="dots" aria-hidden="true">•••</div><h2 class="D">Let’s create<span class="script2">together</span></h2><p>Need content people won’t scroll past, a campaign that pays for itself, or someone to build your social media from strategy to edit? Get in touch.</p></div>
+  <div class="cbox">
+    <div class="cl"><div><span class="l">E-mail</span><a class="v" id="mail" href="mailto:k.davidova@outlook.cz">k.davidova@outlook.cz</a></div><button class="copy" type="button" data-copy="mail">Copy</button></div>
+    <div class="cl"><div><span class="l">Phone</span><a class="v" id="tel" href="tel:+420724777688">+420 724 777 688</a></div><button class="copy" type="button" data-copy="tel">Copy</button></div>
+    <div class="cl"><div><span class="l">LinkedIn</span><a class="v" href="https://www.linkedin.com/in/kl%C3%A1radavidov%C3%A1/" target="_blank" rel="noopener">Klára Davidová ↗</a></div></div>
+    <div class="cl"><div><span class="l">CV</span><a class="v" href="../cv-klara-davidova-en.pdf" target="_blank" rel="noopener">CV (PDF) ↗</a></div></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>© 2026 Klára Davidová</span><span>Figures come from Instagram Insights, Threads, LinkedIn, Search Console and Meta Ads.</span></div></footer>
+
+<dialog id="cd" aria-labelledby="cdT"><div class="bar"><span id="cdT"></span><button class="x" type="button" aria-label="Close">×</button></div><img id="cdI" alt=""></dialog>
+<script>
+(function(){const d=document.getElementById('cd'),i=document.getElementById('cdI'),t=document.getElementById('cdT');
+document.querySelectorAll('[data-cert]').forEach(b=>b.addEventListener('click',()=>{i.src=b.dataset.cert;i.alt=b.dataset.t;t.textContent=b.dataset.t;try{d.showModal()}catch(e){d.setAttribute('open','')}}));
+d.querySelector('.x').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});})();
+
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+  const t=document.getElementById(b.dataset.copy).textContent;
+  const ok=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1600)};
+  try{navigator.clipboard.writeText(t).then(ok,()=>{})}catch(e){}
+}));
+</script>
+</body>
+</html>
